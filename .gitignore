@@ -53,3 +53,7 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Keep the project build script visible to Git
+!compile-gcc.cmd
+!compile-msvc.cmd
